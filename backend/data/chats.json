@@ -1,0 +1,90 @@
+[
+  {
+    "sessionId": "user_1234567890",
+    "userName": "Prince",
+    "userPhone": "1234567890",
+    "mode": "human",
+    "createdAt": "2026-11-19T21:59:44.861Z",
+    "updatedAt": "2026-11-19T22:10:24.632Z",
+    "unreadAdmin": 1,
+    "messages": [
+      {
+        "id": "msg_welcome_1795125584861",
+        "sender": "ai",
+        "senderName": "SoleBot AI",
+        "text": "👋 Namaste! Main SoleVibe AI Assistant hoon. Sneaker recommendations, sizing, order status ya delivery related kuch bhi puchiye! 👟",
+        "timestamp": "2026-11-19T21:59:44.861Z"
+      },
+      {
+        "id": "msg_1795125721953",
+        "sender": "ai",
+        "senderName": "SoleBot AI",
+        "text": "👋 Namaste! SoleVibe Sneaker Assistant me aapka swagat hai. Main aapki kya madad kar sakta hoon? Aap mujhse size guide, trending kicks, order tracking ya returns ke baare me pooch sakte hain!",
+        "timestamp": "2026-11-19T22:02:01.952Z"
+      },
+      {
+        "id": "msg_1795125770200",
+        "sender": "ai",
+        "senderName": "SoleBot AI",
+        "text": "📦 Apna order live track karne ke liye apna **Order ID** (jaise `SV-66349`) yahan type karein, ya fir top navigation me **\"Orders\"** page par ja kar live tracking timeline dekh sakte hain!",
+        "timestamp": "2026-11-19T22:02:50.199Z"
+      },
+      {
+        "id": "msg_1795125803468",
+        "sender": "ai",
+        "senderName": "SoleBot AI",
+        "text": "📦 **Order Details Found: #SV-25226**\n• Status: **Delivered**\n• Item: Jorden School shoe\n• Total Amount: ₹1299\n• Shipping To: NEW DELHI (Prince)\n• UTR: 421728916772\n\nAapka order deliver ho chuka hai! Thank you for choosing SoleVibe 🎉",
+        "timestamp": "2026-11-19T22:03:23.467Z"
+      },
+      {
+        "id": "msg_1795125817856",
+        "sender": "user",
+        "senderName": "Prince",
+        "text": "hii",
+        "timestamp": "2026-11-19T22:03:37.856Z"
+      },
+      {
+        "id": "msg_1795125883923",
+        "sender": "admin",
+        "senderName": "SoleVibe Support (Admin)",
+        "text": "Aapka order verify ho gaya hai, jaldi hi dispatch hoga ✓",
+        "timestamp": "2026-11-19T22:04:43.923Z"
+      },
+      {
+        "id": "msg_1795125885155",
+        "sender": "admin",
+        "senderName": "SoleVibe Support (Admin)",
+        "text": "Aapka order 2-3 working days me deliver ho jayega 🚚",
+        "timestamp": "2026-11-19T22:04:45.155Z"
+      },
+      {
+        "id": "msg_1795125886804",
+        "sender": "admin",
+        "senderName": "SoleVibe Support (Admin)",
+        "text": "Kripya apna 12-digit UPI UTR number confirm karein 💳",
+        "timestamp": "2026-11-19T22:04:46.804Z"
+      },
+      {
+        "id": "msg_1795126193723",
+        "sender": "user",
+        "senderName": "Prince",
+        "text": "421728916772",
+        "timestamp": "2026-11-19T22:09:53.723Z"
+      },
+      {
+        "id": "msg_1795126214922",
+        "sender": "admin",
+        "senderName": "SoleVibe Support (Admin)",
+        "text": "Aapki query resolve ho gayi hai. Any other help needed? 😊",
+        "timestamp": "2026-11-19T22:10:14.922Z"
+      },
+      {
+        "id": "msg_1795126224632",
+        "sender": "user",
+        "senderName": "Prince",
+        "text": "thanku",
+        "timestamp": "2026-11-19T22:10:24.632Z"
+      }
+    ]
+  }
+]

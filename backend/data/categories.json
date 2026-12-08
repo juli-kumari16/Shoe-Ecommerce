@@ -1,0 +1,98 @@
+[
+  {
+    "id": "running",
+    "name": "Running Shoes",
+    "tagline": "High Speed & Cushioning",
+    "itemCount": "56 Models",
+    "badge": "Popular",
+    "badgeIcon": "🔥",
+    "badgeBg": "#dc2626",
+    "iconType": "runner",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85",
+    "color": "#dc2626"
+  },
+  {
+    "id": "sneakers",
+    "name": "Streetwear & Sneakers",
+    "tagline": "Urban Style & Everyday Drips",
+    "itemCount": "74 Models",
+    "badge": "Hot",
+    "badgeIcon": "★",
+    "badgeBg": "#7c3aed",
+    "iconType": "sneaker",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=85",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "sports",
+    "name": "Basketball & Sports",
+    "tagline": "Ankle Support & Court Grip",
+    "itemCount": "32 Models",
+    "badge": "Pro",
+    "badgeIcon": "👑",
+    "badgeBg": "#ea580c",
+    "iconType": "basketball",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=85",
+    "color": "#ea580c"
+  },
+  {
+    "id": "gym",
+    "name": "Gym & Training",
+    "tagline": "Stability for Lifts & HIIT",
+    "itemCount": "38 Models",
+    "badge": "Power",
+    "badgeIcon": "⚡",
+    "badgeBg": "#0891b2",
+    "iconType": "dumbbell",
+    "image": "https://images.unsplash.com/photo-1575537302964-96cd47c06b1b?auto=format&fit=crop&w=700&q=85",
+    "color": "#0891b2"
+  },
+  {
+    "id": "casual",
+    "name": "Casual Walkers",
+    "tagline": "All-Day Cloud Comfort",
+    "itemCount": "56 Models",
+    "badge": "Trending",
+    "badgeIcon": "📈",
+    "badgeBg": "#16a34a",
+    "iconType": "casual",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=700&q=85",
+    "color": "#16a34a"
+  },
+  {
+    "id": "slides",
+    "name": "Slides & Comfort",
+    "tagline": "Post-Workout Relax & Pool",
+    "itemCount": "28 Models",
+    "badge": "Relax",
+    "badgeIcon": "🍃",
+    "badgeBg": "#0d9488",
+    "iconType": "slide",
+    "image": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=700&q=85",
+    "color": "#0d9488"
+  },
+  {
+    "id": "boots",
+    "name": "Outdoor & Boots",
+    "tagline": "Tough Grip for Any Terrain",
+    "itemCount": "19 Models",
+    "badge": "Rugged",
+    "badgeIcon": "🏔️",
+    "badgeBg": "#b45309",
+    "iconType": "boot",
+    "image": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=700&q=85",
+    "color": "#b45309"
+  },
+  {
+    "id": "school-shoe",
+    "name": "School Shoe",
+    "tagline": "comfort formal school shoe",
+    "itemCount": "30+ Models",
+    "badge": "Pro",
+    "badgeIcon": "🔥",
+    "badgeBg": "#dc2626",
+    "iconType": "sneaker",
+    "image": "https://littleslipper.co.za/wp-content/uploads/2019/08/Boys-School-Shoe-Black-Double.jpg",
+    "color": "#dc2626"
+  }
+]

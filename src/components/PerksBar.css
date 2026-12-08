@@ -1,0 +1,60 @@
+/* Perks / Trust Bar */
+.perks-section {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 48px 24px;
+  border-top: 1px solid #1e293b;
+  border-bottom: 1px solid #1e293b;
+}
+
+.perks-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.perk-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.perk-icon-wrap {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.perk-card:hover .perk-icon-wrap {
+  background: var(--primary);
+  color: #ffffff;
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.perk-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.perk-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.perk-subtitle {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.4;
+}

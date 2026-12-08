@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "SoleVibe Admin",
+    "phone": "9999999999",
+    "email": "admin@solevibe.com",
+    "password": "admin123",
+    "role": "admin",
+    "createdAt": "2026-11-19T20:55:01.687Z"
+  },
+  {
+    "id": 2,
+    "name": "Prince",
+    "phone": "1234567890",
+    "password": "123456",
+    "role": "user",
+    "createdAt": "2026-11-19T21:43:39.559Z"
+  }
+]

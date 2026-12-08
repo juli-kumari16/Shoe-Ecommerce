@@ -1,0 +1,180 @@
+/* Why Choose Us / Services Section */
+.why-choose-us-section {
+  padding: 80px 24px;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.why-container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.why-header {
+  text-align: center;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge-services {
+  background: rgba(220, 38, 38, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.why-title {
+  font-size: 36px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.8px;
+}
+
+.why-sub {
+  font-size: 15px;
+  color: #94a3b8;
+  max-width: 540px;
+  line-height: 1.5;
+}
+
+/* 5 Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* Service Card */
+.service-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  background: #243248;
+  border-color: #475569;
+  box-shadow: 0 16px 35px -8px rgba(0, 0, 0, 0.4);
+}
+
+.service-icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  color: #ef4444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.service-card:hover .service-icon-box {
+  background: var(--primary);
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.service-badge {
+  font-size: 10px;
+  font-weight: 800;
+  color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+  border: 1px solid rgba(250, 204, 21, 0.25);
+  padding: 2px 8px;
+  border-radius: 12px;
+  letter-spacing: 0.5px;
+}
+
+.service-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #f8fafc;
+  line-height: 1.25;
+}
+
+.service-desc {
+  font-size: 13.5px;
+  color: #94a3b8;
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .why-choose-us-section {
+    padding: 50px 20px;
+  }
+  .why-title {
+    font-size: 28px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 540px) {
+  .why-choose-us-section {
+    padding: 36px 16px 44px;
+  }
+  .why-header {
+    margin-bottom: 28px;
+  }
+  .why-title {
+    font-size: 22px;
+  }
+  .why-sub {
+    font-size: 12.5px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .service-card {
+    padding: 16px 12px;
+    border-radius: 14px;
+    gap: 8px;
+  }
+  .service-icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+  .service-icon-box svg {
+    width: 20px;
+    height: 20px;
+  }
+  .service-badge {
+    font-size: 9px;
+    padding: 2px 6px;
+  }
+  .service-title {
+    font-size: 13.5px;
+  }
+  .service-desc {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 360px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "SV-25226",
+    "createdAt": "2026-11-19T21:43:56.478Z",
+    "status": "Delivered",
+    "items": [
+      {
+        "id": "p85256",
+        "name": "Jorden School shoe",
+        "brand": "Nike",
+        "category": "school-shoe",
+        "price": 1299,
+        "originalPrice": 1799,
+        "discount": "28% OFF",
+        "rating": 4.8,
+        "reviews": 1,
+        "tag": "EXCLUSIVE",
+        "badgeColor": "#dc2626",
+        "inStock": true,
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "image": "https://www.lacoquetakids.com/cdn/shop/files/BoyClassicSchoolShoesBlack_d52cd536-2cc4-4d97-a005-eaa633ce586d.jpg?v=1754578250&width=3300",
+        "description": "These premium school shoes are designed to provide the perfect combination of comfort, durability, and everyday style. Made for regular school use, they offer a comfortable fit, sturdy construction, and a neat, classic look. The lightweight design allows easy movement throughout the day, while the durable sole provides reliable grip and support. An ideal choice for students looking for comfortable and stylish footwear for daily school activities.",
+        "selectedSize": 8,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 1299,
+    "address": {
+      "fullName": "Prince",
+      "phone": "1234567890",
+      "pincode": "110096",
+      "houseNo": "A-377, Gupta Stationary, New Ashok Nagar",
+      "area": "A-377, Gupta Stationary, New Ashok Nagar",
+      "city": "NEW DELHI",
+      "state": "DELHI",
+      "type": "Home"
+    },
+    "payment": {
+      "mode": "UPI",
+      "vpa": "solevibe.pay@okaxis",
+      "utrNumber": "421728916772",
+      "paidAt": "2026-11-19T21:43:56.478Z",
+      "verified": true
+    },
+    "acceptedAt": "2026-11-19T21:44:07.435Z",
+    "deliveredAt": "2026-11-19T21:44:15.363Z"
+  }
+]

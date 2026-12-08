@@ -1,0 +1,827 @@
+/* Trending Kicks & Drops Section - Exact Match with User Mockup */
+
+.trending-section-custom {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+/* ========================================================
+   1. Dark Atmospheric Header Banner
+   ======================================================== */
+.trending-dark-hero {
+  position: relative;
+  width: 100%;
+  background: radial-gradient(circle at 88% 45%, rgba(220, 38, 38, 0.28) 0%, rgba(17, 24, 39, 0) 55%),
+              linear-gradient(135deg, #090d16 0%, #111827 50%, #180d12 100%);
+  padding: 38px 28px;
+  overflow: hidden;
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.trending-dark-hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -5%;
+  width: 450px;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.trending-dark-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Left Title Column */
+.dark-title-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trending-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(220, 38, 38, 0.22);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #fca5a5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  width: fit-content;
+}
+
+.trending-pill-badge .flame-ico {
+  font-size: 13px;
+}
+
+.trending-main-title {
+  font-size: 36px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.6px;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.title-red-accent {
+  color: #ef4444;
+}
+
+.trending-sub-desc {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+  max-width: 540px;
+  line-height: 1.45;
+}
+
+/* Right Perks Inline */
+.dark-perks-inline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 10px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.perk-inline-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #e2e8f0;
+  white-space: nowrap;
+}
+
+.perk-red-icon {
+  font-size: 15px;
+  filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.5));
+}
+
+.perk-inline-divider {
+  color: rgba(255, 255, 255, 0.18);
+  font-size: 13px;
+}
+
+/* ========================================================
+   2. White Content Container
+   ======================================================== */
+.trending-content-body {
+  width: 100%;
+  background: #ffffff;
+  padding: 28px 24px 44px;
+}
+
+.trending-content-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Category Filter Tabs Bar */
+.trending-tabs-strip {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 2px 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.trending-tabs-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.trend-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: 9999px;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.trend-pill-btn:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.trend-pill-btn.active-red-pill {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.32);
+}
+
+.tab-pill-icon {
+  font-size: 13px;
+}
+
+/* Secondary Controls Row */
+.trending-controls-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 4px 2px 8px;
+}
+
+.products-count-text {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.controls-right-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Auto-scroll Toggle Switch */
+.autoscroll-toggle-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.autoscroll-toggle-wrap input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-switch-slider {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  background-color: #cbd5e1;
+  border-radius: 20px;
+  transition: background-color 0.25s ease;
+}
+
+.toggle-switch-slider::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease;
+}
+
+.autoscroll-toggle-wrap input:checked + .toggle-switch-slider {
+  background-color: #dc2626;
+}
+
+.autoscroll-toggle-wrap input:checked + .toggle-switch-slider::after {
+  transform: translateX(16px);
+}
+
+.toggle-label-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* Arrow Circle Buttons */
+.arrows-pair-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.arrow-circle-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.arrow-circle-btn:hover {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+  transform: scale(1.06);
+}
+
+.controls-pipe {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+/* Sort Dropdown */
+.sort-dropdown-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sort-by-lbl {
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.sort-select-pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.sort-select-pill:focus {
+  border-color: #dc2626;
+}
+
+/* ========================================================
+   3. HORIZONTAL CAROUSEL TRACK & CARDS
+   - ZERO CARD CUTOFF on Left or Right!
+   - EXACTLY 5 CARDS on Desktop View
+   - CSS SCROLL SNAPPING for Crisp Step-by-Step Slides
+   ======================================================== */
+.trending-cards-scroll-track {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Hide ugly scrollbar track */
+  -ms-overflow-style: none;
+  padding: 6px 0 16px 0; /* No horizontal padding to ensure perfect edge-to-edge alignment */
+}
+
+.trending-cards-scroll-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Exact Shoe Card:
+   Formula for exactly 5 cards visible across 100% container with 4 gaps of 16px:
+   calc((100% - 4 * 16px) / 5) = calc((100% - 64px) / 5)
+   Zero leftover width = ZERO cards cut off on left or right!
+*/
+.exact-shoe-card {
+  flex: 0 0 calc((100% - 64px) / 5);
+  width: calc((100% - 64px) / 5);
+  max-width: calc((100% - 64px) / 5);
+  min-width: calc((100% - 64px) / 5);
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
+}
+
+.exact-shoe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.1);
+  border-color: #cbd5e1;
+}
+
+/* Top Image Container */
+.card-top-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.exact-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.exact-shoe-card:hover .exact-card-img {
+  transform: scale(1.08);
+}
+
+/* Tag Badge on Top-Left */
+.exact-card-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #ffffff;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 3.5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+/* Wishlist Heart on Top-Right */
+.exact-wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.exact-wishlist-btn:hover {
+  background: #ffffff;
+  transform: scale(1.1);
+  color: #dc2626;
+}
+
+.exact-wishlist-btn.wishlisted {
+  color: #dc2626;
+}
+
+.filled-red-heart {
+  color: #dc2626;
+}
+
+/* Card Body Details */
+.exact-card-body {
+  padding: 12px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+}
+
+/* Brand & Rating Row */
+.exact-brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exact-brand-name {
+  font-size: 11px;
+  font-weight: 800;
+  color: #94a3b8;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.exact-rating-chip {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #eab308;
+}
+
+.exact-rating-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.exact-rating-revs {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* Title */
+.exact-shoe-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.exact-shoe-title:hover {
+  color: #dc2626;
+}
+
+/* Price Row */
+.exact-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.exact-current-price {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.exact-orig-price {
+  font-size: 11.5px;
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.exact-discount-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #16a34a;
+  background: #dcfce7;
+  padding: 1.5px 5.5px;
+  border-radius: 4px;
+}
+
+/* Sizes Row */
+.exact-size-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.exact-size-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.exact-size-chips-wrap {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.exact-size-chip {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 4px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.exact-size-chip:hover {
+  border-color: #0f172a;
+}
+
+.exact-size-chip.selected-black-chip {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* Card Buttons Row */
+.exact-card-btns-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.exact-btn-cart {
+  padding: 8px 6px;
+  border-radius: 8px;
+  border: 1.5px solid #0f172a;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.exact-btn-cart:hover {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.exact-btn-cart.added-feedback {
+  background: #16a34a;
+  color: #ffffff;
+  border-color: #16a34a;
+}
+
+.exact-btn-buynow {
+  padding: 8px 6px;
+  border-radius: 8px;
+  border: none;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
+  white-space: nowrap;
+}
+
+.exact-btn-buynow:hover {
+  background: #b91c1c;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
+}
+
+/* ========================================================
+   4. Bottom Pagination Indicator Dots
+   ======================================================== */
+.trending-bottom-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.trend-indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.trend-indicator-dot:hover {
+  background: #94a3b8;
+}
+
+.trend-indicator-dot.active-red-dot {
+  background: #dc2626;
+  width: 24px;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.35);
+}
+
+/* Responsive Filter Bar for Mobile */
+.trending-filter-pills-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 4px 2px 10px 2px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.trending-filter-pills-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.category-filter-btn {
+  flex-shrink: 0;
+}
+
+/* ========================================================
+   5. RESPONSIVE MEDIA QUERIES (Zero Cutoff at all widths!)
+   ======================================================== */
+/* 4 cards visible: Screen 1024px to 1240px */
+@media (max-width: 1240px) {
+  .exact-shoe-card {
+    flex: 0 0 calc((100% - 3 * 16px) / 4);
+    width: calc((100% - 3 * 16px) / 4);
+    max-width: calc((100% - 3 * 16px) / 4);
+    min-width: calc((100% - 3 * 16px) / 4);
+  }
+}
+
+/* 3 cards visible: Screen 768px to 1024px */
+@media (max-width: 1024px) {
+  .trending-cards-scroll-track {
+    gap: 14px;
+  }
+  .exact-shoe-card {
+    flex: 0 0 calc((100% - 2 * 14px) / 3);
+    width: calc((100% - 2 * 14px) / 3);
+    max-width: calc((100% - 2 * 14px) / 3);
+    min-width: calc((100% - 2 * 14px) / 3);
+  }
+  .trending-main-title {
+    font-size: 30px;
+  }
+}
+
+/* 2 cards visible: Screen 540px to 768px */
+@media (max-width: 768px) {
+  .trending-dark-hero {
+    padding: 26px 16px;
+  }
+  .trending-content-body {
+    padding: 18px 14px 32px;
+  }
+  .trending-cards-scroll-track {
+    gap: 12px;
+  }
+  .exact-shoe-card {
+    flex: 0 0 calc((100% - 1 * 12px) / 2);
+    width: calc((100% - 1 * 12px) / 2);
+    max-width: calc((100% - 1 * 12px) / 2);
+    min-width: calc((100% - 1 * 12px) / 2);
+  }
+  .dark-perks-inline {
+    width: 100%;
+    justify-content: space-around;
+  }
+  .trending-sub-bar-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .sub-bar-right {
+    justify-content: space-between;
+  }
+}
+
+/* 1 card visible: Screen < 540px (Mobile Phone UX) */
+@media (max-width: 540px) {
+  .trending-dark-hero {
+    padding: 22px 14px;
+  }
+  .trending-pill-badge {
+    font-size: 10px;
+    padding: 3px 10px;
+  }
+  .trending-main-title {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+  .trending-sub-desc {
+    font-size: 12.5px;
+  }
+  .dark-perks-inline {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .dark-perk-item {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .dark-perk-icon {
+    font-size: 14px;
+  }
+  .perk-inline-divider {
+    display: none;
+  }
+  .exact-shoe-card {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    border-radius: 18px;
+  }
+  .shoe-image-wrapper {
+    height: 220px;
+  }
+  .shoe-card-body {
+    padding: 14px;
+    gap: 10px;
+  }
+  .shoe-title-name {
+    font-size: 15px;
+  }
+  .shoe-card-footer-buttons {
+    display: flex;
+    gap: 8px;
+  }
+  .btn-shoe-add-cart,
+  .btn-shoe-buy-now {
+    flex: 1;
+    padding: 10px 8px;
+    font-size: 12px;
+    justify-content: center;
+  }
+}

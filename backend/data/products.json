@@ -1,0 +1,183 @@
+[
+  {
+    "id": "p85256",
+    "name": "Jorden School shoe",
+    "brand": "Nike",
+    "category": "school-shoe",
+    "price": 1299,
+    "originalPrice": 1799,
+    "discount": "28% OFF",
+    "rating": 4.8,
+    "reviews": 1,
+    "tag": "EXCLUSIVE",
+    "badgeColor": "#dc2626",
+    "inStock": true,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "image": "https://www.lacoquetakids.com/cdn/shop/files/BoyClassicSchoolShoesBlack_d52cd536-2cc4-4d97-a005-eaa633ce586d.jpg?v=1754578250&width=3300",
+    "description": "These premium school shoes are designed to provide the perfect combination of comfort, durability, and everyday style. Made for regular school use, they offer a comfortable fit, sturdy construction, and a neat, classic look. The lightweight design allows easy movement throughout the day, while the durable sole provides reliable grip and support. An ideal choice for students looking for comfortable and stylish footwear for daily school activities."
+  },
+  {
+    "id": "p4",
+    "name": "Air Jordan Retro High OG",
+    "brand": "Jordan",
+    "category": "sports",
+    "price": 16999,
+    "originalPrice": 22999,
+    "discount": "26% OFF",
+    "rating": 5,
+    "reviews": 440,
+    "tag": "EXCLUSIVE",
+    "badgeColor": "#dc2626",
+    "inStock": true,
+    "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=800&q=80",
+    "description": "A timeless court classic with high-grade full-grain leather, padded ankle collars, and iconic Wings branding."
+  },
+  {
+    "id": "p5",
+    "name": "Adidas Originals Superstar",
+    "brand": "Adidas",
+    "category": "casual",
+    "price": 5999,
+    "originalPrice": 7999,
+    "discount": "25% OFF",
+    "rating": 4.6,
+    "reviews": 290,
+    "tag": "CLASSIC",
+    "badgeColor": "#10b981",
+    "inStock": true,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "image": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?auto=format&fit=crop&w=800&q=80",
+    "description": "Iconic shell-toe design with serrated 3-Stripes and smooth synthetic leather upper for versatile everyday wear."
+  },
+  {
+    "id": "p6",
+    "name": "Vans Old Skool Classic",
+    "brand": "Vans",
+    "category": "casual",
+    "price": 4499,
+    "originalPrice": 5999,
+    "discount": "25% OFF",
+    "rating": 4.7,
+    "reviews": 388,
+    "tag": "TRENDING",
+    "badgeColor": "#0ea5e9",
+    "inStock": true,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=80",
+    "description": "The legendary low-top skate shoe with durable canvas uppers, reinforced toe caps, and signature waffle rubber outsoles."
+  },
+  {
+    "id": "p7",
+    "name": "New Balance 574 Legacy",
+    "brand": "New Balance",
+    "category": "sneakers",
+    "price": 7999,
+    "originalPrice": 10999,
+    "discount": "27% OFF",
+    "rating": 4.8,
+    "reviews": 326,
+    "tag": "RETRO FLEX",
+    "badgeColor": "#d97706",
+    "inStock": true,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=800&q=80",
+    "description": "ENCAP midsole technology pairs lightweight foam with a durable polyurethane rim for all-day dependable support."
+  },
+  {
+    "id": "p3",
+    "name": "Nike Air Force 1 '07 Low",
+    "brand": "Nike",
+    "category": "sneakers",
+    "price": 7499,
+    "originalPrice": 9999,
+    "discount": "25% OFF",
+    "rating": 4.7,
+    "reviews": 512,
+    "tag": "NEW ARRIVAL",
+    "badgeColor": "#8b5cf6",
+    "inStock": true,
+    "sizes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80",
+    "description": "The radiance lives on with crisp leather overlays, heritage stitched style, and legendary Air-Sole cushioning."
+  },
+  {
+    "id": "p1",
+    "name": "Nike Air Max 270 React",
+    "brand": "Nike",
+    "category": "sneakers",
+    "price": 8999,
+    "originalPrice": 13999,
+    "discount": "36% OFF",
+    "rating": 4.8,
+    "reviews": 320,
+    "tag": "BESTSELLER",
+    "badgeColor": "#ef4444",
+    "inStock": true,
+    "sizes": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "description": "The Nike Air Max 270 delivers unmatched, all-day comfort with a huge Max Air unit in the heel and soft foam midsole."
+  },
+  {
+    "id": "p2",
+    "name": "Nike ZoomX Vaporfly 3",
+    "brand": "Nike",
+    "category": "running",
+    "price": 14999,
+    "originalPrice": 20999,
+    "discount": "28% OFF",
+    "rating": 4.9,
+    "reviews": 184,
+    "tag": "TOP RATED",
+    "badgeColor": "#f59e0b",
+    "inStock": true,
+    "sizes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80",
+    "description": "Engineered for marathon speed and personal bests, featuring responsive ZoomX foam and a carbon-fiber flyplate."
+  }
+]
