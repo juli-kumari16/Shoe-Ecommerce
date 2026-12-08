@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './AdminDashboard.css';
 import { socket } from '../services/socket';
 import AdminChatManager from './AdminChatManager';
+import { apiUrl } from '../config/api';
 import {
   CheckIcon,
   ShoppingBagIcon,
@@ -129,28 +130,28 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
     setLoading(true);
     try {
       // 1. Fetch Orders
-      const orderRes = await fetch('http://localhost:5001/api/orders');
+      const orderRes = await fetch(apiUrl('/api/orders'));
       const orderData = await orderRes.json();
       if (orderData.success) {
         setOrders(orderData.orders || []);
       }
 
       // 2. Fetch Products
-      const prodRes = await fetch('http://localhost:5001/api/products');
+      const prodRes = await fetch(apiUrl('/api/products'));
       const prodData = await prodRes.json();
       if (prodData.success) {
         setProducts(prodData.products || []);
       }
 
       // 3. Fetch Categories
-      const catRes = await fetch('http://localhost:5001/api/categories');
+      const catRes = await fetch(apiUrl('/api/categories'));
       const catData = await catRes.json();
       if (catData.success) {
         setCategories(catData.categories || []);
       }
 
       // 4. Fetch Users
-      const userRes = await fetch('http://localhost:5001/api/users');
+      const userRes = await fetch(apiUrl('/api/users'));
       const userData = await userRes.json();
       if (userData.success) {
         setUsers(userData.users || []);
@@ -219,7 +220,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
     setAuthError('');
 
     try {
-      const res = await fetch('http://localhost:5001/api/login', {
+      const res = await fetch(apiUrl('/api/login'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ phone: adminPhone, password: adminPassword })
@@ -260,7 +261,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
   // ==========================================
   const handleAcceptOrder = async (orderId) => {
     try {
-      const res = await fetch(`http://localhost:5001/api/orders/${orderId}/accept`, {
+      const res = await fetch(apiUrl(`/api/orders/${orderId}/accept`), {
         method: 'POST'
       });
       const data = await res.json();
@@ -277,7 +278,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
 
   const handleDeliverOrder = async (orderId) => {
     try {
-      const res = await fetch(`http://localhost:5001/api/orders/${orderId}/deliver`, {
+      const res = await fetch(apiUrl(`/api/orders/${orderId}/deliver`), {
         method: 'POST'
       });
       const data = await res.json();
@@ -294,7 +295,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
 
   const handleCancelOrder = async (orderId) => {
     try {
-      const res = await fetch(`http://localhost:5001/api/orders/${orderId}/status`, {
+      const res = await fetch(apiUrl(`/api/orders/${orderId}/status`), {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ status: 'Cancelled' })
@@ -339,7 +340,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
     };
 
     try {
-      const res = await fetch('http://localhost:5001/api/products', {
+      const res = await fetch(apiUrl('/api/products'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
@@ -364,7 +365,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
     if (!window.confirm(`Are you sure you want to delete "${name}" from shoe catalog?`)) return;
 
     try {
-      const res = await fetch(`http://localhost:5001/api/products/${id}`, {
+      const res = await fetch(apiUrl(`/api/products/${id}`), {
         method: 'DELETE'
       });
       if (res.ok) {
@@ -405,7 +406,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
     };
 
     try {
-      const res = await fetch('http://localhost:5001/api/categories', {
+      const res = await fetch(apiUrl('/api/categories'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
@@ -430,7 +431,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
   const handleDeleteCategory = async (id, name) => {
     if (!window.confirm(`Are you sure you want to delete category "${name}"?`)) return;
     try {
-      const res = await fetch(`http://localhost:5001/api/categories/${id}`, {
+      const res = await fetch(apiUrl(`/api/categories/${id}`), {
         method: 'DELETE'
       });
       if (res.ok) {
@@ -741,7 +742,7 @@ export default function AdminDashboard({ onBackToStore, currentUser }) {
               {/* Server Status Pill */}
               <div className="server-status-pill" title="Socket.IO Real-time Synchronization Active">
                 <span className={`status-indicator-dot ${isSocketConnected ? 'online' : 'online'}`}></span>
-                <span>{isSocketConnected ? '⚡ Real-time Socket Live' : 'API: Port 5001 Live'}</span>
+                <span>{isSocketConnected ? '⚡ Real-time Socket Live' : 'API: Live'}</span>
               </div>
 
               {/* Refresh Data Button */}

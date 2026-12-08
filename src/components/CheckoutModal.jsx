@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './CheckoutModal.css';
 import { CheckIcon, ShieldCheckIcon } from './Icons';
+import { apiUrl } from '../config/api';
 
 export default function CheckoutModal({
   isOpen,
@@ -121,7 +122,7 @@ export default function CheckoutModal({
     };
 
     try {
-      const response = await fetch('http://localhost:5001/api/orders', {
+      const response = await fetch(apiUrl('/api/orders'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(orderPayload)

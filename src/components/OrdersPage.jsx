@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './OrdersPage.css';
 import { socket } from '../services/socket';
+import { apiUrl } from '../config/api';
 import {
   ChevronLeftIcon,
   ShoppingBagIcon,
@@ -31,7 +32,7 @@ export default function OrdersPage({ onBackToStore, onSelectProduct, currentUser
   const fetchOrders = async (showSpinner = false) => {
     if (showSpinner) setIsRefreshing(true);
     try {
-      const res = await fetch('http://localhost:5001/api/orders');
+      const res = await fetch(apiUrl('/api/orders'));
       const data = await res.json();
 
       let localSaved = [];

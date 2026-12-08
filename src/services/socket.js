@@ -1,6 +1,5 @@
 import { io } from 'socket.io-client';
-
-const SOCKET_SERVER_URL = 'http://localhost:5001';
+import { SOCKET_SERVER_URL } from '../config/api';
 
 // Shared socket instance with automatic reconnection
 export const socket = io(SOCKET_SERVER_URL, {

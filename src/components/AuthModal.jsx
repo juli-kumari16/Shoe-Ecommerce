@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './AuthModal.css';
+import { apiUrl } from '../config/api';
 
 export default function AuthModal({
   isOpen,
@@ -52,7 +53,7 @@ export default function AuthModal({
     setLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5001/api/login', {
+      const response = await fetch(apiUrl('/api/login'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ phone: cleanPhone, password: loginPassword })
@@ -147,7 +148,7 @@ export default function AuthModal({
     setLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5001/api/signup', {
+      const response = await fetch(apiUrl('/api/signup'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

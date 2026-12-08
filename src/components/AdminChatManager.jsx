@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import './AdminChatManager.css';
 import { socket } from '../services/socket';
+import { apiUrl } from '../config/api';
 import {
   SearchIcon,
   SendIcon,
@@ -109,7 +110,7 @@ export default function AdminChatManager({ showActionToast }) {
     socket.on('chat:new_message', handleNewMessage);
 
     // Initial REST sync fetch as safety fallback
-    fetch('http://localhost:5001/api/chats')
+    fetch(apiUrl('/api/chats'))
       .then((res) => res.json())
       .then((data) => {
         if (data.success && Array.isArray(data.chats)) {

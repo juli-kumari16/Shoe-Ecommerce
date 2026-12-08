@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './Login.css';
+import { apiUrl } from '../config/api';
 
 export default function Login({ onClose, onLoginSuccess, currentUser, onLogout }) {
   const [email, setEmail] = useState('');
@@ -22,7 +23,7 @@ export default function Login({ onClose, onLoginSuccess, currentUser, onLogout }
     setLoading(true);
 
     try {
-      const response = await fetch('http://localhost:5001/api/login', {
+      const response = await fetch(apiUrl('/api/login'), {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

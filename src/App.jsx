@@ -17,6 +17,7 @@ import BottomNavBar from './components/BottomNavBar';
 import ChatWidget from './components/ChatWidget';
 import { productsData, categoriesData } from './data/shoesData';
 import { CheckIcon } from './components/Icons';
+import { apiUrl } from './config/api';
 
 export default function App() {
   // Determine initial view from URL path (/admin, /orders, /)
@@ -119,8 +120,8 @@ export default function App() {
   const fetchStoreData = async () => {
     try {
       const [prodRes, catRes] = await Promise.all([
-        fetch('http://localhost:5001/api/products'),
-        fetch('http://localhost:5001/api/categories')
+        fetch(apiUrl('/api/products')),
+        fetch(apiUrl('/api/categories'))
       ]);
 
       const prodData = await prodRes.json();

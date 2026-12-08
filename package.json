@@ -8,6 +8,8 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
+    "start": "node backend/server.js",
+    "build:start": "npm run build && node backend/server.js",
     "server": "node backend/server.js",
     "server:dev": "node --watch backend/server.js"
   },
